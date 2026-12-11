@@ -1,0 +1,7 @@
+# AGI2027 — корневой сайт GitHub Pages. Открыт для поисковых систем.
+User-agent: *
+Allow: /
+
+Sitemap: https://agi2027.github.io/sitemap.xml
+Sitemap: https://agi2027.github.io/RUUSA-SHOP-V0/sitemap.xml
+Sitemap: https://agi2027.github.io/BEAUTY-VIBE-SHOP-V0/sitemap.xml
