@@ -1,7 +1,3 @@
-# AGI2027 — корневой сайт GitHub Pages. Открыт для поисковых систем.
+# Режим DEMO (D43, D50): сайт закрыт от индексации до запуска продаж; на страницах — meta robots noindex, nofollow.
 User-agent: *
-Allow: /
-
-Sitemap: https://agi2027.github.io/sitemap.xml
-Sitemap: https://agi2027.github.io/RUUSA-SHOP-V0/sitemap.xml
-Sitemap: https://agi2027.github.io/BEAUTY-VIBE-SHOP-V0/sitemap.xml
+Disallow: /

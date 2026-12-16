@@ -1,0 +1,108 @@
+/* Хаб RUUSA (agi2027.github.io). Дизайн-токены Beauty Vibe; шрифты Fraunces + Manrope — локальные файлы (OFL), без CDN. */
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/manrope-cyrillic-400-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/manrope-cyrillic-700-normal.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/manrope-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/manrope-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/fraunces-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+20AC, U+2122; }
+
+:root {
+  --ink: #3B1F2B;
+  --bg: #FBF4EF;
+  --cta: #9E3F57;
+  --cta-dark: #7E2F45;
+  --muted: #6E5A62;
+  --blush: #F1D3D3;
+  --sage: #A9B8A0;
+  --champagne: #E9D8B4;
+  --navy: #0E1B2C;
+  --line: #E4D3CB;
+  --card: #FFFDFB;
+  --tg: #1F6FA8;
+  --tg-dark: #17567f;
+  --sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --radius: 14px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--sans); font-size: 1rem; line-height: 1.6; color: var(--ink); background: var(--bg); overflow-wrap: break-word; }
+a { color: var(--cta); text-underline-offset: .18em; }
+a:hover { color: var(--cta-dark); }
+:focus-visible { outline: 3px solid var(--cta); outline-offset: 2px; border-radius: 4px; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 1.25rem; }
+.skip { position: absolute; left: .75rem; top: -4rem; z-index: 10; background: var(--ink); color: #fff; padding: .6rem 1rem; border-radius: 8px; }
+.skip:focus { top: .75rem; color: #fff; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; letter-spacing: .005em; }
+h1 { font-size: clamp(2.1rem, 5.4vw, 3.4rem); margin: .2em 0 .35em; }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2.1rem); margin: 0 0 .6em; }
+h3 { font-size: 1.35rem; margin: 0 0 .35em; }
+p { margin: .5em 0 .9em; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: .6rem 1.25rem; border-radius: 999px; font-weight: 700; font-size: .98rem; text-decoration: none; border: 1px solid transparent; transition: background .15s ease; }
+.btn-cta { background: var(--cta); color: #fff; }
+.btn-cta:hover { background: var(--cta-dark); color: #fff; }
+.btn-tg { background: var(--tg); color: #fff; }
+.btn-tg:hover { background: var(--tg-dark); color: #fff; }
+.btn-ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
+.btn-ghost:hover { background: var(--ink); color: #fff; }
+.btn-sm { min-height: 38px; padding: .35rem .95rem; font-size: .9rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.1rem 0 0; }
+
+.site-header { border-bottom: 1px solid var(--line); }
+.header-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.4rem; padding-top: .9rem; padding-bottom: .9rem; }
+.logo { font-family: var(--serif); font-size: 1.7rem; font-weight: 600; color: var(--ink); text-decoration: none; margin-right: auto; letter-spacing: .02em; }
+.nav { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; margin: 0; padding: 0; list-style: none; }
+.nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem; }
+.nav a:hover { color: var(--cta); }
+.header-cta { display: flex; gap: .45rem; margin: 0; }
+
+.hero { padding: 4.2rem 0 3.4rem; background: radial-gradient(1100px 420px at 85% 0%, var(--blush) 0%, rgba(241, 211, 211, 0) 70%); }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; color: var(--muted); margin: 0; }
+.lead { font-size: 1.18rem; max-width: 58ch; color: var(--ink); }
+
+section { padding: 3.2rem 0; scroll-margin-top: 1rem; }
+.band { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stores { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.store { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem 1.6rem 1.4rem; box-shadow: 0 10px 30px rgba(59, 31, 43, .06); }
+.store-beauty { background: linear-gradient(160deg, #FFF8F4 0%, var(--blush) 140%); }
+.store-ruusa { background: linear-gradient(160deg, #FFFDFB 0%, var(--champagne) 160%); }
+.store-tag { align-self: flex-start; font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); background: rgba(255, 255, 255, .7); border: 1px solid var(--line); border-radius: 999px; padding: .15rem .7rem; margin-bottom: .9rem; }
+.store h3 { font-size: 1.75rem; }
+.store h3 a { color: var(--ink); text-decoration: none; }
+.store h3 a:hover { color: var(--cta); }
+.store ul { margin: .2rem 0 .4rem; padding-left: 1.1rem; }
+.store li { margin: .15rem 0; }
+.store .actions { margin-top: auto; padding-top: 1rem; }
+
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; counter-reset: s; list-style: none; margin: 0; padding: 0; }
+.steps li { counter-increment: s; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; }
+.steps li::before { content: counter(s); display: inline-grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--cta); color: #fff; font-weight: 700; margin-bottom: .6rem; }
+.steps h3 { font-family: var(--sans); font-size: 1.05rem; font-weight: 700; }
+.steps p { margin: 0; color: var(--muted); font-size: .95rem; }
+.note { margin-top: 1.4rem; }
+
+.contacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.contact-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.4rem; background: var(--card); }
+.contact-card ul { list-style: none; margin: .3rem 0 0; padding: 0; }
+.contact-card li { margin: .35rem 0; }
+
+.site-footer { border-top: 1px solid var(--line); padding: 2rem 0 2.4rem; color: var(--muted); font-size: .92rem; }
+.footer-row { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; }
+.footer-row ul { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; list-style: none; margin: 0; padding: 0; }
+
+.sticky-cta { display: none; }
+@media (max-width: 860px) {
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .stores, .contacts { grid-template-columns: 1fr; }
+  .header-cta, .nav { display: none; }
+  .hero { padding: 2.6rem 0 2.2rem; }
+  section { padding: 2.4rem 0; }
+  .sticky-cta { display: flex; gap: .5rem; position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: .55rem .8rem calc(.55rem + env(safe-area-inset-bottom)); background: rgba(251, 244, 239, .97); border-top: 1px solid var(--line); box-shadow: 0 -4px 14px rgba(59, 31, 43, .08); }
+  .sticky-cta .btn { flex: 1 1 0; padding-left: .5rem; padding-right: .5rem; white-space: nowrap; font-size: .92rem; }
+  body { padding-bottom: 4.6rem; }
+}
+@media (max-width: 420px) { .steps { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+@media print { .sticky-cta, .header-cta { display: none; } }
